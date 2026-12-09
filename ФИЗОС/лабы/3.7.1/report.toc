@@ -1,13 +1,25 @@
 \babel@toc {russian}{}\relax 
 \contentsline {section}{\numberline {1}Аннотация}{2}{section.1}%
 \contentsline {section}{\numberline {2}Теоретические сведения}{2}{section.2}%
-\contentsline {section}{\numberline {3}Экспериментальная установка и методика}{2}{section.3}%
-\contentsline {section}{\numberline {4}Результаты измерений и обработка}{3}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Низкочастотная зависимость $\xi (\nu )$}{3}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Сдвиг фаз на низких и средних частотах}{4}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Высокие частоты}{5}{subsection.4.3}%
-\contentsline {subsection}{\numberline {4.4}Индуктивность катушки}{6}{subsection.4.4}%
-\contentsline {section}{\numberline {5}Сводная таблица результатов}{8}{section.5}%
-\contentsline {section}{\numberline {6}Оценка погрешностей}{8}{section.6}%
-\contentsline {section}{\numberline {7}Выводы}{8}{section.7}%
-\contentsline {section}{\numberline {A}Графики}{9}{appendix.A}%
+\contentsline {subsection}{\numberline {2.1}Уравнение диффузии поля}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Поле в тонкостенном цилиндре}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Низкочастотное приближение ($\delta \gg h$)}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Высокочастотное приближение для фазы ($\delta \ll h$)}{2}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Индуктивность катушки с экраном}{3}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Экспериментальная установка}{3}{section.3}%
+\contentsline {paragraph}{Параметры установки:}{3}{section*.2}%
+\contentsline {paragraph}{Приборные погрешности:}{3}{section*.3}%
+\contentsline {paragraph}{Оценка $\nu _h$ (п.~1):}{3}{section*.4}%
+\contentsline {section}{\numberline {4}Результаты и обработка}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Метод 1 (п.~7): $\sigma _1$ из $1/\xi ^2 = f(\nu ^2)$}{3}{subsection.4.1}%
+\contentsline {paragraph}{Результат:}{3}{section*.5}%
+\contentsline {subsection}{\numberline {4.2}Метод 2 (п.~8): $\sigma _2$ из $\operatorname {tg}\psi = f(\nu )$}{3}{subsection.4.2}%
+\contentsline {paragraph}{Результат:}{4}{section*.6}%
+\contentsline {subsection}{\numberline {4.3}Метод 3 (п.~9): $\sigma _3$ из $\psi - \pi /4 = f(\sqrt {\nu })$}{4}{subsection.4.3}%
+\contentsline {paragraph}{Результат:}{4}{section*.7}%
+\contentsline {subsection}{\numberline {4.4}Метод 4 (п.~10): $\sigma _4$ из $L(\nu )$}{4}{subsection.4.4}%
+\contentsline {paragraph}{Результат:}{4}{section*.8}%
+\contentsline {subsection}{\numberline {4.5}Сравнение теории и эксперимента (п.~12)}{4}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Сводная таблица результатов (п.~11)}{5}{section.5}%
+\contentsline {section}{\numberline {6}Выводы}{5}{section.6}%
+\contentsline {section}{\numberline {A}Графики}{6}{appendix.A}%

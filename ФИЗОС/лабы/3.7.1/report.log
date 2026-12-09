@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.7)  5 NOV 2026 01:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.7)  4 DEC 2026 02:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -647,11 +647,11 @@ Package hyperref Info: Link coloring OFF on input line 13.
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/cm-super/cm-super-t2a.enc}] (./report.toc
-LaTeX Font Info:    Trying to load font information for U+msa on input line 6.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 6.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -664,97 +664,248 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.33 \newpage
-              [1] [2]
+l.35 	\newpage
+               [1]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 84.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\xi' on input line 84.
+(hyperref)                removing `math shift' on input line 65.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\nu' on input line 84.
+(hyperref)                removing `\delta' on input line 65.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 84.
+(hyperref)                removing `\gg' on input line 65.
 
-<plot_3_7_1_xi_low.png, id=98, 578.16pt x 397.485pt>
-File: plot_3_7_1_xi_low.png Graphic file (type png)
-<use plot_3_7_1_xi_low.png>
-Package pdftex.def Info: plot_3_7_1_xi_low.png  used on input line 123.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
-[3] [4 <./plot_3_7_1_xi_low.png>]
-<plot_3_7_1_tgpsi.png, id=116, 578.16pt x 397.485pt>
-File: plot_3_7_1_tgpsi.png Graphic file (type png)
-<use plot_3_7_1_tgpsi.png>
-Package pdftex.def Info: plot_3_7_1_tgpsi.png  used on input line 168.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
- [5 <./plot_3_7_1_tgpsi.png>]
-<plot_3_7_1_xi_all.png, id=126, 650.43pt x 397.485pt>
-File: plot_3_7_1_xi_all.png Graphic file (type png)
-<use plot_3_7_1_xi_all.png>
-Package pdftex.def Info: plot_3_7_1_xi_all.png  used on input line 207.
-(pdftex.def)             Requested size: 425.6556pt x 260.12714pt.
- [6 <./plot_3_7_1_xi_all.png>]
-<plot_3_7_1_L.png, id=137, 578.16pt x 397.485pt>
-File: plot_3_7_1_L.png Graphic file (type png)
-<use plot_3_7_1_L.png>
-Package pdftex.def Info: plot_3_7_1_L.png  used on input line 253.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
- [7 <./plot_3_7_1_L.png>]
-File: plot_3_7_1_xi_low.png Graphic file (type png)
-<use plot_3_7_1_xi_low.png>
-Package pdftex.def Info: plot_3_7_1_xi_low.png  used on input line 287.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
-File: plot_3_7_1_tgpsi.png Graphic file (type png)
-<use plot_3_7_1_tgpsi.png>
-Package pdftex.def Info: plot_3_7_1_tgpsi.png  used on input line 291.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
- [8]
-File: plot_3_7_1_xi_all.png Graphic file (type png)
-<use plot_3_7_1_xi_all.png>
-Package pdftex.def Info: plot_3_7_1_xi_all.png  used on input line 295.
-(pdftex.def)             Requested size: 425.6556pt x 260.12714pt.
-File: plot_3_7_1_L.png Graphic file (type png)
-<use plot_3_7_1_L.png>
-Package pdftex.def Info: plot_3_7_1_L.png  used on input line 299.
-(pdftex.def)             Requested size: 396.63496pt x 272.68195pt.
- [9] [10] (./report.aux)
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 65.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 72.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\delta' on input line 72.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\ll' on input line 72.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 72.
+
+[2]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\xi' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\nu' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 100.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\new@ifnextchar' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\psi' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\nu' on input line 117.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 117.
+
+[3]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\psi' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\pi' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\@ifnextchar' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\nu' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 128.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\nu' on input line 141.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 141.
+
+[4] [5]
+<plot_p7.png, id=182, 578.16pt x 361.35pt>
+File: plot_p7.png Graphic file (type png)
+<use plot_p7.png>
+Package pdftex.def Info: plot_p7.png  used on input line 204.
+(pdftex.def)             Requested size: 411.14528pt x 256.9628pt.
+<plot_p8.png, id=184, 578.16pt x 361.35pt>
+File: plot_p8.png Graphic file (type png)
+<use plot_p8.png>
+Package pdftex.def Info: plot_p8.png  used on input line 211.
+(pdftex.def)             Requested size: 411.14528pt x 256.9628pt.
+<plot_p9.png, id=185, 578.16pt x 361.35pt>
+File: plot_p9.png Graphic file (type png)
+<use plot_p9.png>
+Package pdftex.def Info: plot_p9.png  used on input line 218.
+(pdftex.def)             Requested size: 411.14528pt x 256.9628pt.
+ [6 <./plot_p7.png> <./plot_p8.png>]
+<plot_p10.png, id=193, 578.16pt x 361.35pt>
+File: plot_p10.png Graphic file (type png)
+<use plot_p10.png>
+Package pdftex.def Info: plot_p10.png  used on input line 225.
+(pdftex.def)             Requested size: 411.14528pt x 256.9628pt.
+<plot_p12.png, id=194, 722.7pt x 433.62pt>
+File: plot_p12.png Graphic file (type png)
+<use plot_p12.png>
+Package pdftex.def Info: plot_p12.png  used on input line 232.
+(pdftex.def)             Requested size: 435.32422pt x 261.19295pt.
+ [7 <./plot_p9.png> <./plot_p10.png>] [8 <./plot_p12.png>] (./report.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `report.out' has not changed.
-(rerunfilecheck)             Checksum: DB6ECAF999145F6A4B75C7445CBAF87B;2680.
+(rerunfilecheck)             Checksum: EFA8B083A1E965201E823B4E0634CC8A;4217.
  ) 
 Here is how much of TeX's memory you used:
- 12540 strings out of 474222
- 190585 string characters out of 5748734
- 1936975 words of memory out of 5000000
- 34590 multiletter control sequences out of 15000+600000
- 575789 words of font info for 78 fonts, out of 8000000 for 9000
+ 12588 strings out of 474222
+ 191057 string characters out of 5748734
+ 1937975 words of memory out of 5000000
+ 34611 multiletter control sequences out of 15000+600000
+ 577642 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,654b,501s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/f
-onts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf/fonts/type1/public/cm-super
-/sfbx1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/
-share/texmf/fonts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/ty
-pe1/public/cm-super/sfbx2488.pfb></usr/share/texmf/fonts/type1/public/cm-super/
-sfcc1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/s
-hare/texmf/fonts/type1/public/cm-super/sfrm2074.pfb>
-Output written on report.pdf (11 pages, 378508 bytes).
+ 75i,10n,79p,553b,501s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/
+type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
+msfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
+/symbols/msam10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb>
+</usr/share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fo
+nts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-
+super/sfbx2488.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfcc1728.pfb><
+/usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf/fon
+ts/type1/public/cm-super/sfrm2074.pfb>
+Output written on report.pdf (9 pages, 454854 bytes).
 PDF statistics:
- 235 PDF objects out of 1000 (max. 8388607)
- 184 compressed objects within 2 object streams
- 43 named destinations out of 1000 (max. 500000)
- 117 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 297 PDF objects out of 1000 (max. 8388607)
+ 238 compressed objects within 3 object streams
+ 65 named destinations out of 1000 (max. 500000)
+ 162 words of extra memory for PDF output out of 10000 (max. 10000000)
 

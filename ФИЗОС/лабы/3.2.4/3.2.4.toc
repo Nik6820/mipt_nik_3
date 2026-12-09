@@ -1,0 +1,18 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Аннотация}{2}{section.1}%
+\contentsline {section}{\numberline {2}Теоретические сведения}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Свободные затухающие колебания}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Вынужденные колебания}{2}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Экспериментальная установка и методика измерений}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Экспериментальная установка}{2}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Методика измерений}{3}{subsection.3.2}%
+\contentsline {section}{\numberline {4}Результаты и подробная обработка данных}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Определение параметров контура (\(L\) и \(C_0\))}{3}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Логарифмический декремент затухания}{4}{subsection.4.2}%
+\contentsline {paragraph}{Критическое сопротивление.}{4}{section*.2}%
+\contentsline {subsection}{\numberline {4.3}Амплитудно- и фазово-частотные характеристики}{4}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Процессы установления и затухания}{5}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Оценка погрешностей}{5}{section.5}%
+\contentsline {section}{\numberline {6}Выводы}{6}{section.6}%
+\contentsline {section}{\numberline {A}Схемы и осциллограммы из описания}{7}{appendix.A}%
+\contentsline {section}{\numberline {B}Обработанные графики}{8}{appendix.B}%
