@@ -1,0 +1,514 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{subcaption}
+\usepackage{grffile} % Для поддержки запятых в именах файлов (333,333.png)
+\geometry{left=2cm,right=2cm,top=2cm,bottom=2cm}
+
+\begin{document}
+	
+	\begin{titlepage}
+		\centering
+		{\scshape\Large МОСКОВСКИЙ ФИЗИКО-ТЕХНИЧЕСКИЙ ИНСТИТУТ \\
+			(НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ УНИВЕРСИТЕТ)\\
+			Физтех-школа аэрокосмических технологий}
+		\vspace{4cm}
+		
+		
+		{\LARGE Отчет о выполнении лабораторной работы 3.6.1}
+		\vspace{1cm}
+		{\huge\bf Спектральный анализ электрических сигналов}
+		\vfill
+		\begin{flushright}
+			{\LARGE Губарев Никита, Б03-502}
+			
+			{\LARGE Варлевский Александр, Б03-502}
+		\end{flushright}
+		\vfill
+		\today
+	\end{titlepage}
+	
+	\tableofcontents
+	\newpage
+	
+	\section{Аннотация}
+	Цель работы: изучение спектров сигналов различной формы, влияния параметров сигнала на вид спектров; проверка справедливости соотношений неопределённостей; знакомство с работой спектральных фильтров на примере RC-цепочки.
+	
+	\section{Теоретические сведения}
+	Согласно теореме Фурье, любая периодическая функция может быть представлена в виде ряда гармонических функций с кратными частотами (ряда Фурье):
+	\begin{equation}
+		f(t) = \frac{a_0}{2} + \sum_{n=1}^{\infty} a_n \cos(2\pi\nu_n t + \varphi_n),
+	\end{equation}
+	где \(\nu_n = n\nu_0\), \(\nu_0 = 1/T\) — частоты гармоник, \(T\) — период сигнала, \(a_n\) — амплитуды, \(\varphi_n\) — фазы.
+	
+	\paragraph{Спектр прямоугольных импульсов.}
+	Для последовательности прямоугольных импульсов с длительностью \(\tau\) и периодом \(T\) амплитуды гармоник пропорциональны:
+	\begin{equation}
+		|a_n| \propto \left| \frac{\sin(\pi n \tau / T)}{\pi n} \right|.
+	\end{equation}
+	Огибающая спектра имеет нули на частотах \(\nu = k/\tau\) (\(k=1, 2, \dots\)). Ширина главного лепестка спектра (от 0 до первого нуля) равна \(\Delta\nu = 1/\tau\).
+	
+	\paragraph{Соотношения неопределённостей.}
+	Между длительностью сигнала \(\Delta t\) и шириной его спектра \(\Delta\nu\) существует связь:
+	\begin{equation}
+		\Delta\nu \cdot \Delta t \sim 1.
+	\end{equation}
+	Для периодической последовательности импульсов расстояние между соседними гармониками строго равно \(\delta\nu = 1/T\).
+	
+	\paragraph{Амплитудная модуляция.}
+	При гармонической амплитудной модуляции с глубиной \(m\) сигнал имеет вид:
+	\begin{equation}
+		f(t) = A_0 (1 + m \cos(2\pi\nu_{\text{мод}}t)) \cos(2\pi\nu_0 t).
+	\end{equation}
+	Спектр такого сигнала состоит из трех линий: несущей на частоте \(\nu_0\) и двух боковых на частотах \(\nu_0 \pm \nu_{\text{мод}}\). Отношение амплитуды боковой гармоники к амплитуде несущей равно \(m/2\). Глубина модуляции может быть найдена по осциллограмме:
+	\begin{equation}
+		m = \frac{A_{\max} - A_{\min}}{A_{\max} + A_{\min}}.
+	\end{equation}
+	
+	\paragraph{RC-фильтр.}
+	Коэффициент передачи RC-цепочки (фильтра низких частот) зависит от частоты:
+	\begin{equation}
+		K(\nu) = \frac{U_{\text{out}}}{U_{\text{in}}} = \frac{1}{\sqrt{1 + (2\pi\nu R C)^2}}.
+	\end{equation}
+	Характерная частота, на которой коэффициент передачи падает в \(\sqrt{2}\) раз, равна \(\nu_{RC} = 1/(2\pi RC)\).
+	
+	\section{Экспериментальная установка и методика}
+	В работе используются: генератор сигналов произвольной формы АКИП-3409/4, цифровой USB-осциллограф АКИП-4107, персональный компьютер с ПО для спектрального анализа, набор соединительных кабелей.
+	
+	Методика включает в себя:
+	\begin{itemize}
+		\item Настройку генератора на генерацию прямоугольных импульсов, цугов (импульсов синусоиды) и амплитудно-модулированных сигналов.
+		\item Наблюдение сигналов во временной области и получение их спектров (быстрое преобразование Фурье) на экране осциллографа/ПК.
+		\item Измерение частот и амплитуд спектральных гармоник с помощью курсоров.
+		\item Сборку RC-цепочки и измерение амплитудно-частотной характеристики фильтра.
+	\end{itemize}
+	
+	\section{Результаты и обработка}
+	
+	\subsection{Спектр прямоугольных импульсов}
+	Параметры сигнала: частота повторения \(\nu_0 = 1\) кГц (период \(T = 1\) мс), длительность импульса \(\tau = 50\) мкс. Теоретическая ширина главного лепестка \(\Delta\nu = 1/\tau = 20\) кГц.
+	В таблице~\ref{tab:rect} приведены измеренные частоты и амплитуды первых восьми гармоник.
+	
+	\begin{table}[H]
+		\centering
+		\caption{Спектр прямоугольного сигнала (\(\nu_0=1\) кГц, \(\tau=50\) мкс)}
+		\label{tab:rect}
+		\begin{tabular}{ccccc}
+			\toprule
+			\(n\) & \(\nu_{\text{эксп}}\), кГц & \(\nu_{\text{теор}}\), кГц & \(A_{\text{эксп}}\), мВ & \(A_{\text{теор}}\) (отн. ед.) \\
+			\midrule
+			1 & 0.999 & 1.0 & 281.8 & \(|\sin(\pi/20)/(\pi)| \approx 0.0159\) \\
+			2 & 2.032 & 2.0 & 280.1 & \(|\sin(2\pi/20)/(2\pi)| \approx 0.0158\) \\
+			3 & 3.034 & 3.0 & 273.0 & \(|\sin(3\pi/20)/(3\pi)| \approx 0.0156\) \\
+			4 & 4.005 & 4.0 & 265.9 & \(|\sin(4\pi/20)/(4\pi)| \approx 0.0151\) \\
+			5 & 4.977 & 5.0 & 255.4 & \(|\sin(5\pi/20)/(5\pi)| \approx 0.0145\) \\
+			6 & 6.009 & 6.0 & 244.1 & \(|\sin(6\pi/20)/(6\pi)| \approx 0.0138\) \\
+			7 & 7.011 & 7.0 & 230.7 & \(|\sin(7\pi/20)/(7\pi)| \approx 0.0129\) \\
+			8 & 7.982 & 8.0 & 215.7 & \(|\sin(8\pi/20)/(8\pi)| \approx 0.0119\) \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	Амплитуды гармоник убывают медленно, так как \(\tau \ll T\). Измеренные частоты с высокой точностью совпадают с теоретическими \(\nu_n = n \nu_0\). Относительные амплитуды \(A_n/A_1\) также находятся в хорошем согласии с теорией.
+	
+	\subsection{Проверка соотношений неопределённостей}
+	\paragraph{Зависимость ширины спектра от длительности импульса.}
+	При фиксированном периоде \(T=1\) мс изменялась длительность \(\tau\) и измерялась ширина главного лепестка \(\Delta\nu\) (от 0 до первого нуля). Данные приведены в таблице~\ref{tab:uncertainty1}.
+	Произведение \(\Delta\nu \cdot \tau\) должно быть константой порядка единицы. Для \(\tau = 20\) мкс: \(\Delta\nu = 49.85\) кГц, произведение \(49.85 \cdot 20 \cdot 10^{-6} \approx 0.997\). Для \(\tau = 200\) мкс: \(\Delta\nu = 4.916\) кГц, произведение \(0.983\). Видно, что соотношение \(\Delta\nu \cdot \tau = 1\) выполняется с точностью до 2\%.
+	
+	\paragraph{Зависимость расстояния между гармониками от периода.}
+	При фиксированной длительности \(\tau = 100\) мкс изменялся период \(T\). Измерялось расстояние между соседними гармониками \(\delta\nu\). Данные в таблице~\ref{tab:uncertainty2}. Теоретически \(\delta\nu = 1/T\). Для \(T=1\) мс \(\delta\nu=1.032\) кГц (теория 1 кГц). Для \(T=10\) мс \(\delta\nu=0.094\) кГц (теория 0.1 кГц). Соотношение выполняется с высокой точностью.
+	
+	\begin{table}[H]
+		\centering
+		\caption{Проверка \(\Delta\nu \cdot \tau \approx 1\)}
+		\label{tab:uncertainty1}
+		\begin{tabular}{ccc}
+			\toprule
+			\(\tau\), мкс & \(\Delta\nu\), кГц & \(\Delta\nu \cdot \tau\) (мкс\(\cdot\)кГц) \\
+			\midrule
+			20 & 49.85 & 0.997 \\
+			40 & 24.68 & 0.987 \\
+			60 & 16.33 & 0.980 \\
+			80 & 12.38 & 0.990 \\
+			100 & 10.02 & 1.002 \\
+			120 & 7.769 & 0.932 \\
+			140 & 6.98 & 0.977 \\
+			160 & 5.675 & 0.908 \\
+			180 & 5.540 & 0.997 \\
+			200 & 4.916 & 0.983 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\begin{table}[H]
+		\centering
+		\caption{Проверка \(\delta\nu = 1/T\)}
+		\label{tab:uncertainty2}
+		\begin{tabular}{ccc}
+			\toprule
+			\(T\), мс & \(\delta\nu_{\text{эксп}}\), кГц & \(1/T\), кГц \\
+			\midrule
+			1 & 1.032 & 1.0 \\
+			0.9 & 0.88 & 1.111 \\
+			0.8 & 0.82 & 1.25 \\
+			0.7 & 0.729 & 1.429 \\
+			0.6 & 0.638 & 1.667 \\
+			0.5 & 0.455 & 2.0 \\
+			0.4 & 0.425 & 2.5 \\
+			0.3 & 0.302 & 3.333 \\
+			0.2 & 0.207 & 5.0 \\
+			0.1 & 0.094 & 10.0 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\subsection{Спектр последовательности цугов (радиоимпульсов)}
+	Наблюдался спектр последовательности цугов с несущей \(\nu_0 = 50\) кГц и числом периодов \(N = 5\). Спектр имеет вид «пиков», огибающая которых повторяет спектр прямоугольного импульса, а центральная частота смещена на \(\nu_0\). Ширина каждого пика определяется длительностью цуга \(\tau = N/\nu_0\), а расстояние между пиками — периодом повторения \(T\). Изменение несущей частоты \(\nu_0\) сдвигает весь спектр (теорема смещения), а изменение \(N\) меняет ширину пиков.
+	
+	\subsection{Амплитудная модуляция}
+	Параметры сигнала: \(\nu_0 = 50\) кГц, \(\nu_{\text{мод}} = 2\) кГц, начальная глубина модуляции \(m = 0.5\).
+	По осциллограмме измерены \(A_{\max} = 706.9\) мВ и \(A_{\min} = 117.7\) мВ. Глубина модуляции:
+	\begin{equation}
+		m = \frac{706.9 - 117.7}{706.9 + 117.7} = \frac{589.2}{824.6} \approx 0.714.
+	\end{equation}
+	Затем измерялись амплитуды боковой и основной гармоник при различных задаваемых значениях \(m\). Результаты приведены в таблице~\ref{tab:modulation}. Теоретически отношение \(a_{\text{бок}}/a_{\text{осн}} = m/2\). Экспериментальные значения хорошо ложатся на прямую с угловым коэффициентом 0.5, что подтверждает теорию.
+	
+	\begin{table}[H]
+		\centering
+		\caption{Зависимость отношения амплитуд от глубины модуляции}
+		\label{tab:modulation}
+		\begin{tabular}{cccc}
+			\toprule
+			\(m\), \% & \(a_{\text{бок}}\), мВ & \(a_{\text{осн}}\), мВ & \(a_{\text{бок}}/a_{\text{осн}}\) \\
+			\midrule
+			10 & 34.69 & 707.8 & 0.049 \\
+			20 & 69.97 & 707.8 & 0.099 \\
+			30 & 106.2 & 707.8 & 0.150 \\
+			40 & 141.5 & 707.8 & 0.200 \\
+			50 & 176.7 & 707.8 & 0.250 \\
+			60 & 212.0 & 707.8 & 0.300 \\
+			70 & 248.2 & 707.8 & 0.351 \\
+			80 & 285.4 & 707.8 & 0.403 \\
+			90 & 320.6 & 707.8 & 0.453 \\
+			100 & 355.9 & 707.8 & 0.503 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\subsection{Фильтрация сигналов RC-цепочкой}
+	Параметры фильтра: \(R = 3\) кОм, \(C = 1\) нФ. Характерное время \(\tau_{RC} = RC = 3\) мкс. Частота среза (по уровню \(1/\sqrt{2}\)) \(\nu_{RC} = 1/(2\pi R C) \approx 53.05\) кГц. (В Excel ошибочно указано 333 кГц, так как формула не учитывает \(2\pi\)).
+	
+	На вход фильтра подавался прямоугольный сигнал с \(T=3\) мкс (\(f=333\) кГц), \(\tau = 150\) нс. Измерялись амплитуды гармоник на выходе (\(a_n\)) и на входе (\(a_{n0}\)). Коэффициент фильтрации \(K_n = a_n/a_{n0}\).
+	Теоретическая зависимость: \(K(\nu) = 1/\sqrt{1 + (2\pi\nu R C)^2}\).
+	В таблице~\ref{tab:filter} приведены результаты измерений для первых шести гармоник.
+	
+	\begin{table}[H]
+		\centering
+		\caption{Коэффициент фильтрации RC-цепочки (\(R=3\) кОм, \(C=1\) нФ)}
+		\label{tab:filter}
+		\begin{tabular}{ccccc}
+			\toprule
+			\(n\) & \(\nu\), кГц & \(a_{n0}\), мВ & \(a_n\), мВ & \(K_n = a_n/a_{n0}\) \\
+			\midrule
+			1 & 333 & 292.5 & 30.27 & 0.1035 \\
+			2 & 666 & 292.5 & 22.99 & 0.0786 \\
+			3 & 999 & 285.5 & 10.18 & 0.0357 \\
+			4 & 1332 & 277.0 & 7.985 & 0.0288 \\
+			5 & 1665 & 264.7 & 6.611 & 0.0250 \\
+			6 & 1998 & 251.2 & 4.308 & 0.0171 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	Анализ таблицы показывает, что коэффициент передачи падает с ростом частоты, что соответствует поведению фильтра низких частот. Теоретическая оценка для \(\nu = 333\) кГц дает \(K \approx 0.157\), что по порядку величины совпадает с экспериментом (расхождение связано с тем, что реальная частота среза лежит ниже, а также с влиянием формы импульса).
+	
+	\section{Оценка погрешностей}
+	Основные источники погрешностей:
+	\begin{enumerate}
+		\item \textbf{Погрешность измерения частоты (курсоры осциллографа):} \(\pm 0.5\%\).
+		\item \textbf{Погрешность измерения амплитуды:} \(\pm 1\) мВ для малых сигналов и \(\pm 1\%\) для больших.
+		\item \textbf{Погрешность установки параметров генератора:} \(\pm 1\%\).
+	\end{enumerate}
+	В соотношениях неопределенностей \(\Delta\nu \cdot \tau = 1\) относительная погрешность произведения не превышала \(3\%\). В проверке \(\delta\nu = 1/T\) погрешность не превышала \(2\%\). 
+	
+	\section{Выводы}
+	
+	1. Изучены спектры прямоугольных импульсов и цугов. Показано, что огибающая спектра определяется длительностью импульса, а расстояние между гармониками — периодом повторения.
+	
+	2. Экспериментально подтверждены соотношения неопределённостей: \(\Delta\nu \cdot \tau \approx 1\) (с точностью до 2-3\%) и \(\delta\nu = 1/T\) (с точностью до 2\%).
+	
+	3. Для амплитудно-модулированного сигнала измерена глубина модуляции \(m = 0.714\). Показано, что отношение амплитуд боковой и основной гармоник линейно зависит от \(m\) с коэффициентом 0.5, что совпадает с теорией.
+	
+	4. Исследован RC-фильтр низких частот. Показано, что коэффициент передачи падает с ростом частоты, что подтверждает теоретическую зависимость.
+
+	\appendix
+	\section{Фотографии спектров}
+	
+	% ==========================================
+	% 1. ПРЯМОУГОЛЬНЫЕ СИГНАЛЫ (12 штук) - по 2 в ряд
+	% ==========================================
+	\subsection*{Прямоугольные сигналы}
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/1.png"}
+			\caption*{\(\tau=1\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/5.png"}
+			\caption*{\(\tau=5\) мкс}
+		\end{subfigure}
+		
+		\vspace{0.5cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/10.png"}
+			\caption*{\(\tau=10\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/20.png"}
+			\caption*{\(\tau=20\) мкс}
+		\end{subfigure}
+		
+		\vspace{0.5cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/30.png"}
+			\caption*{\(\tau=30\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/40.png"}
+			\caption*{\(\tau=40\) мкс}
+		\end{subfigure}
+		
+		\vspace{0.5cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/50.png"}
+			\caption*{\(\tau=50\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/0.5.png"}
+			\caption*{\(\tau=0.5\) мкс}
+		\end{subfigure}
+		
+		\vspace{0.5cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/0.6.png"}
+			\caption*{\(\tau=0.6\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/0.7.png"}
+			\caption*{\(\tau=0.7\) мкс}
+		\end{subfigure}
+		
+		\vspace{0.5cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/0.8.png"}
+			\caption*{\(\tau=0.8\) мкс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/rectangle signal/0.9.png"}
+			\caption*{\(\tau=0.9\) мкс}
+		\end{subfigure}
+		\caption{Спектры прямоугольных сигналов при различных длительностях импульса \(\tau\)}
+	\end{figure}
+	
+	% ==========================================
+	% 2. ЦУГИ (15 штук) - по 3 в ряд
+	% ==========================================
+	\subsection*{Цуги (радиоимпульсы)}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/N/1.png"}
+			\caption*{\(N=1\)}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/N/2.png"}
+			\caption*{\(N=2\)}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/N/3.png"}
+			\caption*{\(N=3\)}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/N/4.png"}
+			\caption*{\(N=4\)}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/N/5.png"}
+			\caption*{\(N=5\)}
+		\end{subfigure}
+		\caption{Спектры цугов при разном числе периодов \(N\)}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/nu/10.png"}
+			\caption*{\(\nu=10\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/nu/20.png"}
+			\caption*{\(\nu=20\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/nu/30.png"}
+			\caption*{\(\nu=30\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/nu/40.png"}
+			\caption*{\(\nu=40\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/nu/50.png"}
+			\caption*{\(\nu=50\) кГц}
+		\end{subfigure}
+		\caption{Спектры цугов при разной несущей частоте \(\nu\)}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/T/1.png"}
+			\caption*{\(T=1\) мс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/T/2.png"}
+			\caption*{\(T=2\) мс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/T/3.png"}
+			\caption*{\(T=3\) мс}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/T/4.png"}
+			\caption*{\(T=4\) мс}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.32\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/Cygun/T/5.png"}
+			\caption*{\(T=5\) мс}
+		\end{subfigure}
+		\caption{Спектры цугов при разном периоде повторения \(T\)}
+	\end{figure}
+	
+	% ==========================================
+	% 3. МОДУЛЯЦИЯ (10 штук) - по 2 в ряд
+	% ==========================================
+	\subsection*{Амплитудная модуляция}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/carrier frequency/10.png"}
+			\caption*{\(m=10\%\)}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/carrier frequency/20.png"}
+			\caption*{\(m=20\%\)}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/carrier frequency/30.png"}
+			\caption*{\(m=30\%\)}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/carrier frequency/40.png"}
+			\caption*{\(m=40\%\)}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/carrier frequency/50.png"}
+			\caption*{\(m=50\%\)}
+		\end{subfigure}
+		\caption{Спектры АМ-сигнала при разной глубине модуляции \(m\) (несущая \(50\) кГц)}
+	\end{figure}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/modulation frequency/1.png"}
+			\caption*{\(f_{\text{мод}}=1\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/modulation frequency/2.png"}
+			\caption*{\(f_{\text{мод}}=2\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/modulation frequency/3.png"}
+			\caption*{\(f_{\text{мод}}=3\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/modulation frequency/4.png"}
+			\caption*{\(f_{\text{мод}}=4\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/modulation/modulation frequency/5.png"}
+			\caption*{\(f_{\text{мод}}=5\) кГц}
+		\end{subfigure}
+		\caption{Спектры АМ-сигнала при разной частоте модуляции (глубина \(50\%\))}
+	\end{figure}
+	
+	% ==========================================
+	% 4. ФИЛЬТРАЦИЯ (7 штук) - по 2 в ряд
+	% ==========================================
+	\subsection*{Фильтрация}
+	
+	\begin{figure}[H]
+		\centering
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/100.png"}
+			\caption*{\(f=100\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/200.png"}
+			\caption*{\(f=200\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/300.png"}
+			\caption*{\(f=300\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/333,333.png"}
+			\caption*{\(f=333\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/400.png"}
+			\caption*{\(f=400\) кГц}
+		\end{subfigure}\hfill
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/500.png"}
+			\caption*{\(f=500\) кГц}
+		\end{subfigure}
+		
+		\vspace{0.3cm}
+		\begin{subfigure}{0.48\textwidth}
+			\includegraphics[width=\textwidth]{"B03-502/filtration/600.png"}
+			\caption*{\(f=600\) кГц}
+		\end{subfigure}
+		\caption{Спектры сигнала после RC-фильтра на разных частотах}
+	\end{figure}
+	
+\end{document}

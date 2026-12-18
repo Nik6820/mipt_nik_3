@@ -1,0 +1,19 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Аннотация}{2}{section.1}%
+\contentsline {section}{\numberline {2}Теоретические сведения}{2}{section.2}%
+\contentsline {paragraph}{Спектр прямоугольных импульсов.}{2}{section*.2}%
+\contentsline {paragraph}{Соотношения неопределённостей.}{2}{section*.3}%
+\contentsline {paragraph}{Амплитудная модуляция.}{2}{section*.4}%
+\contentsline {paragraph}{RC-фильтр.}{2}{section*.5}%
+\contentsline {section}{\numberline {3}Экспериментальная установка и методика}{3}{section.3}%
+\contentsline {section}{\numberline {4}Результаты и обработка}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Спектр прямоугольных импульсов}{3}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Проверка соотношений неопределённостей}{3}{subsection.4.2}%
+\contentsline {paragraph}{Зависимость ширины спектра от длительности импульса.}{3}{section*.7}%
+\contentsline {paragraph}{Зависимость расстояния между гармониками от периода.}{4}{section*.8}%
+\contentsline {subsection}{\numberline {4.3}Спектр последовательности цугов (радиоимпульсов)}{4}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Амплитудная модуляция}{4}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Фильтрация сигналов RC-цепочкой}{5}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Оценка погрешностей}{5}{section.5}%
+\contentsline {section}{\numberline {6}Выводы}{6}{section.6}%
+\contentsline {section}{\numberline {A}Фотографии спектров}{8}{appendix.A}%
